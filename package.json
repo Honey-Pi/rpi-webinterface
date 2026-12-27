@@ -16,7 +16,7 @@
     "@angular/animations": "^13.2.1",
     "@angular/common": "^13.2.1",
     "@angular/compiler": "^13.2.1",
-    "@angular/core": "^13.2.1",
+    "@angular/core": "^20.3.28",
     "@angular/forms": "^13.2.1",
     "@angular/http": "^7.2.16",
     "@angular/platform-browser": "^13.2.1",
