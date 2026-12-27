@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@angular-devkit/build-angular": "^13.2.2",
-    "@angular/cli": "^13.2.2",
+    "@angular/cli": "^22.3.2",
     "@angular/compiler-cli": "^13.2.1",
     "@angular/language-service": "^13.2.1",
     "@ngx-translate/core": "^13.0.0",
