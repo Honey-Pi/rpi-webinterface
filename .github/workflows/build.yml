@@ -12,7 +12,7 @@ jobs:
     - uses: actions/setup-node@v4.0.1 # this installs node and npm for us
       with:
         node-version: '20.10.0'
-    - uses: actions/cache@v3.3.2 # this allows for re-using node_modules caching, making builds a bit faster.
+    - uses: actions/cache@55cc8345863c7cc4c66a329aec7e433d2d1c52a9 # v6.1.0 - this allows for re-using node_modules caching, making builds a bit faster.
       with:
         path: ~/.npm
         key: ${{ runner.os }}-node-${{ hashFiles('**/package-lock.json') }}
